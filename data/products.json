@@ -1,0 +1,252 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Netflix",
+      "category": "Streaming",
+      "desc": "La plataforma de streaming más popular del mundo. Películas, series y documentales originales.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Pantalla / 1 Mes", "price": 3500 },
+        { "label": "1 Pantalla / 3 Meses", "price": 9500 },
+        { "label": "2 Pantallas / 1 Mes", "price": 5500 },
+        { "label": "2 Pantallas / 3 Meses", "price": 14500 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Disney+",
+      "category": "Streaming",
+      "desc": "Marvel, Star Wars, Pixar, National Geographic y todo el contenido Disney.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 2500 },
+        { "label": "3 Meses", "price": 6500 },
+        { "label": "6 Meses", "price": 11500 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "HBO Max",
+      "category": "Streaming",
+      "desc": "Series y películas de HBO, Warner Bros, DC Comics y contenido exclusivo.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 2800 },
+        { "label": "3 Meses", "price": 7200 },
+        { "label": "6 Meses", "price": 13000 }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Prime Video",
+      "category": "Streaming",
+      "desc": "Películas, series originales de Amazon y contenido exclusivo.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 2200 },
+        { "label": "3 Meses", "price": 5800 },
+        { "label": "6 Meses", "price": 10500 }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Paramount+",
+      "category": "Streaming",
+      "desc": "CBS, MTV, Nickelodeon, Comedy Central y deportes en vivo.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 1800 },
+        { "label": "3 Meses", "price": 4800 }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Star+",
+      "category": "Streaming",
+      "desc": "Deportes en vivo de ESPN, películas y series para adultos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 2500 },
+        { "label": "3 Meses", "price": 6500 }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Apple TV+",
+      "category": "Streaming",
+      "desc": "Series y películas originales de Apple de alta calidad.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 2000 },
+        { "label": "3 Meses", "price": 5200 }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Crunchyroll",
+      "category": "Anime",
+      "desc": "El mejor anime del mundo. Simulcasts directo desde Japón.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 1500 },
+        { "label": "3 Meses", "price": 4000 }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Spotify Premium",
+      "category": "Música",
+      "desc": "Música sin anuncios, modo offline y calidad extrema.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 1800 },
+        { "label": "3 Meses", "price": 4800 },
+        { "label": "6 Meses", "price": 8500 }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "YouTube Premium",
+      "category": "Música",
+      "desc": "YouTube sin anuncios, YouTube Music y reproducción en segundo plano.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 2000 },
+        { "label": "3 Meses", "price": 5200 }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Deezer",
+      "category": "Música",
+      "desc": "Música en alta fidelidad con modo Flow personalizado.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 1500 },
+        { "label": "3 Meses", "price": 4000 }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Tidal",
+      "category": "Música",
+      "desc": "Música en calidad HiFi y Master. Para audiófilos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 2200 },
+        { "label": "3 Meses", "price": 5800 }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Canva Pro",
+      "category": "Productividad",
+      "desc": "Diseño gráfico profesional con miles de plantillas y herramientas.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 2500 },
+        { "label": "3 Meses", "price": 6500 },
+        { "label": "1 Año", "price": 22000 }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "ChatGPT Plus",
+      "category": "Productividad",
+      "desc": "Acceso a GPT-4, plugins, navegación web y análisis de archivos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 15000 },
+        { "label": "3 Meses", "price": 42000 }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "NordVPN",
+      "category": "Productividad",
+      "desc": "VPN premium para navegar seguro y acceder a contenido de cualquier país.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 2500 },
+        { "label": "3 Meses", "price": 6500 },
+        { "label": "1 Año", "price": 18000 }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Xbox Game Pass",
+      "category": "Gaming",
+      "desc": "Cientos de juegos para Xbox y PC. Nuevos títulos cada mes.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 4500 },
+        { "label": "3 Meses", "price": 12000 }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "PlayStation Plus",
+      "category": "Gaming",
+      "desc": "Juegos mensuales gratis, multijugador online y catálogo de clásicos.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 4000 },
+        { "label": "3 Meses", "price": 10500 }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Combo Streaming",
+      "category": "Combos",
+      "desc": "Netflix + Disney+ + HBO Max + Prime Video. Todo en uno.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 8500 },
+        { "label": "3 Meses", "price": 22000 }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Combo Música",
+      "category": "Combos",
+      "desc": "Spotify + YouTube Premium. Música sin límites.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 3200 },
+        { "label": "3 Meses", "price": 8500 }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Combo Full",
+      "category": "Combos",
+      "desc": "Netflix + Disney+ + HBO Max + Spotify + YouTube Premium. El pack completo.",
+      "image": "",
+      "inStock": true,
+      "options": [
+        { "label": "1 Mes", "price": 12000 },
+        { "label": "3 Meses", "price": 32000 }
+      ]
+    }
+  ]
+}

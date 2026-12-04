@@ -1,0 +1,36 @@
+{
+  "logoUrl": "images/uploads/kaizen-store-logo.png",
+  "whatsappNumber": "5491134973142",
+  "paymentAlias": "kaizenstore.777",
+  "paymentCbu": "1430001713028273670010",
+  "paymentTitular": "Gonzalo Ezequiel Barraza",
+  "loginPassword": "Revendedor1",
+  "categories": [
+    "Streaming",
+    "Anime",
+    "Música",
+    "Productividad",
+    "Gaming",
+    "Combos"
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo recibo mi cuenta después de pagar?",
+      "a": "Una vez acreditado el pago, te enviamos los datos de la cuenta por WhatsApp en el momento."
+    },
+    {
+      "q": "¿Las cuentas tienen garantía?",
+      "a": "Sí. Ante cualquier problema con la cuenta, te la reemplazamos sin costo durante toda la duración contratada."
+    },
+    {
+      "q": "¿Qué medios de pago aceptan?",
+      "a": "Trabajamos con transferencia bancaria. Coordiná el pago por WhatsApp al confirmar tu pedido."
+    },
+    {
+      "q": "¿Puedo revender los servicios?",
+      "a": "¡Esa es la idea! Todos los precios del catálogo son de revendedor para que armes tu propio negocio."
+    }
+  ],
+  "aboutText1": "Kaizen Store nació con una misión simple: que cualquier persona pueda vender servicios de streaming con precios de revendedor y entrega inmediata.",
+  "aboutText2": "Trabajamos todos los días para ofrecer las mejores cuentas del mercado, con garantía de reemplazo y atención personalizada por WhatsApp. Tu crecimiento es nuestro crecimiento."
+}
