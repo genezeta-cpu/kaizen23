@@ -4,7 +4,7 @@
   "paymentAlias": "kaizenstore.777",
   "paymentCbu": "1430001713028273670010",
   "paymentTitular": "Gonzalo Ezequiel Barraza",
-  "loginPassword": "Revendedor1",
+  "loginPassword": "kaizen23",
   "categories": [
     "Streaming",
     "Anime",
@@ -14,12 +14,30 @@
     "Combos"
   ],
   "faqs": [
-    { "q": "¿Cómo funciona el servicio?", "a": "Vos comprás las cuentas a precio de revendedor y las revendés a tus clientes. Nosotros te entregamos los datos de acceso y vos se los pasás a tu cliente." },
-    { "q": "¿Las cuentas son compartidas o individuales?", "a": "Depende del servicio. Netflix y Disney+ suelen ser compartidas (perfil propio). Spotify y otros son individuales. Te especificamos al momento de la entrega." },
-    { "q": "¿Qué pasa si la cuenta deja de funcionar?", "a": "Tenés garantía de reemplazo. Si la cuenta falla, nos avisás por WhatsApp y te la reemplazamos sin costo dentro del período contratado." },
-    { "q": "¿Cuánto tardan en entregar?", "a": "La entrega es inmediata una vez acreditado el pago. En minutos tenés los datos de acceso." },
-    { "q": "¿Puedo cambiar los precios?", "a": "Sí, los precios que ves son de revendedor. Vos los marcás como quieras para tus clientes. Mientras más vendás, mejores precios te damos." },
-    { "q": "¿Hacen factura?", "a": "No emitimos factura. Trabajamos con transferencia bancaria o Mercado Pago." }
+    {
+      "q": "¿Cómo funciona el servicio?",
+      "a": "Vos comprás las cuentas a precio de revendedor y las revendés a tus clientes. Nosotros te entregamos los datos de acceso y vos se los pasás a tu cliente."
+    },
+    {
+      "q": "¿Las cuentas son compartidas o individuales?",
+      "a": "Depende del servicio. Netflix y Disney+ suelen ser compartidas (perfil propio). Spotify y otros son individuales. Te especificamos al momento de la entrega."
+    },
+    {
+      "q": "¿Qué pasa si la cuenta deja de funcionar?",
+      "a": "Tenés garantía de reemplazo. Si la cuenta falla, nos avisás por WhatsApp y te la reemplazamos sin costo dentro del período contratado."
+    },
+    {
+      "q": "¿Cuánto tardan en entregar?",
+      "a": "La entrega es inmediata una vez acreditado el pago. En minutos tenés los datos de acceso."
+    },
+    {
+      "q": "¿Puedo cambiar los precios?",
+      "a": "Sí, los precios que ves son de revendedor. Vos los marcás como quieras para tus clientes. Mientras más vendás, mejores precios te damos."
+    },
+    {
+      "q": "¿Hacen factura?",
+      "a": "No emitimos factura. Trabajamos con transferencia bancaria o Mercado Pago."
+    }
   ],
   "aboutText1": "Somos Kaizen Store, tu proveedor de confianza de cuentas de streaming, música y productividad. Trabajamos con revendedores de toda Argentina para que puedas armar tu propio negocio desde cero.",
   "aboutText2": "Nuestro objetivo es simple: darte los mejores precios del mercado, entrega inmediata y soporte real cuando lo necesites. No somos intermediarios, somos tu socio."
