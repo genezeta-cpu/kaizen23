@@ -790,7 +790,7 @@ function renderCart(){
       subtotal += lineTotal;
       const row = document.createElement("div");
       row.className = "cart-item";
-      row.innerHTML = '<div><div class="cart-item-name">' + product.name + '</div><div class="cart-item-price">' + option.label + ' · ' + formatPrice(option.price) + ' x ' + qty + ' = ' + formatPrice(lineTotal) + '</div></div><div class="qty-controls"><button class="qty-btn" onclick="changeQty(\'' + key + '\', -1)>−</button><span style="font-size:13px;">' + qty + '</span><button class="qty-btn" onclick="changeQty(\'' + key + '\', 1)>+</button><button class="remove-btn" onclick="removeFromCart(\'' + key + '\')>✕</button></div>';
+      row.innerHTML = '<div><div class="cart-item-name">' + product.name + '</div><div class="cart-item-price">' + option.label + ' · ' + formatPrice(option.price) + ' x ' + qty + ' = ' + formatPrice(lineTotal) + '</div></div><div class="qty-controls"><button class="qty-btn" onclick="changeQty('' + key + '', -1)">−</button><span style="font-size:13px;">' + qty + '</span><button class="qty-btn" onclick="changeQty('' + key + '', 1)">+</button><button class="remove-btn" onclick="removeFromCart('' + key + '')">✕</button></div>';
       itemsEl.appendChild(row);
     });
   }

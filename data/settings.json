@@ -14,23 +14,13 @@
     "Combos"
   ],
   "faqs": [
-    {
-      "q": "¿Cómo recibo mi cuenta después de pagar?",
-      "a": "Una vez acreditado el pago, te enviamos los datos de la cuenta por WhatsApp en el momento."
-    },
-    {
-      "q": "¿Las cuentas tienen garantía?",
-      "a": "Sí. Ante cualquier problema con la cuenta, te la reemplazamos sin costo durante toda la duración contratada."
-    },
-    {
-      "q": "¿Qué medios de pago aceptan?",
-      "a": "Trabajamos con transferencia bancaria. Coordiná el pago por WhatsApp al confirmar tu pedido."
-    },
-    {
-      "q": "¿Puedo revender los servicios?",
-      "a": "¡Esa es la idea! Todos los precios del catálogo son de revendedor para que armes tu propio negocio."
-    }
+    { "q": "¿Cómo funciona el servicio?", "a": "Vos comprás las cuentas a precio de revendedor y las revendés a tus clientes. Nosotros te entregamos los datos de acceso y vos se los pasás a tu cliente." },
+    { "q": "¿Las cuentas son compartidas o individuales?", "a": "Depende del servicio. Netflix y Disney+ suelen ser compartidas (perfil propio). Spotify y otros son individuales. Te especificamos al momento de la entrega." },
+    { "q": "¿Qué pasa si la cuenta deja de funcionar?", "a": "Tenés garantía de reemplazo. Si la cuenta falla, nos avisás por WhatsApp y te la reemplazamos sin costo dentro del período contratado." },
+    { "q": "¿Cuánto tardan en entregar?", "a": "La entrega es inmediata una vez acreditado el pago. En minutos tenés los datos de acceso." },
+    { "q": "¿Puedo cambiar los precios?", "a": "Sí, los precios que ves son de revendedor. Vos los marcás como quieras para tus clientes. Mientras más vendás, mejores precios te damos." },
+    { "q": "¿Hacen factura?", "a": "No emitimos factura. Trabajamos con transferencia bancaria o Mercado Pago." }
   ],
-  "aboutText1": "Kaizen Store nació con una misión simple: que cualquier persona pueda vender servicios de streaming con precios de revendedor y entrega inmediata.",
-  "aboutText2": "Trabajamos todos los días para ofrecer las mejores cuentas del mercado, con garantía de reemplazo y atención personalizada por WhatsApp. Tu crecimiento es nuestro crecimiento."
+  "aboutText1": "Somos Kaizen Store, tu proveedor de confianza de cuentas de streaming, música y productividad. Trabajamos con revendedores de toda Argentina para que puedas armar tu propio negocio desde cero.",
+  "aboutText2": "Nuestro objetivo es simple: darte los mejores precios del mercado, entrega inmediata y soporte real cuando lo necesites. No somos intermediarios, somos tu socio."
 }
