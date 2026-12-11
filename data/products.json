@@ -53,7 +53,7 @@
       "name": "HBO Max",
       "category": "Streaming",
       "desc": "Series y películas de HBO, Warner Bros, DC Comics y contenido exclusivo.",
-      "image": "",
+      "image": "/images/uploads/images.jfif",
       "inStock": true,
       "options": [
         {
@@ -75,7 +75,7 @@
       "name": "Prime Video",
       "category": "Streaming",
       "desc": "Películas, series originales de Amazon y contenido exclusivo.",
-      "image": "",
+      "image": "/images/uploads/amazon-prime-video-seeklogo.png",
       "inStock": true,
       "options": [
         {
@@ -97,7 +97,7 @@
       "name": "Paramount+",
       "category": "Streaming",
       "desc": "CBS, MTV, Nickelodeon, Comedy Central y deportes en vivo.",
-      "image": "",
+      "image": "/images/uploads/paramount-seeklogo.png",
       "inStock": true,
       "options": [
         {
@@ -133,7 +133,7 @@
       "name": "Apple TV+",
       "category": "Streaming",
       "desc": "Series y películas originales de Apple de alta calidad.",
-      "image": "",
+      "image": "/images/uploads/apple-tv-logo-png_seeklogo-314167.png",
       "inStock": true,
       "options": [
         {
