@@ -5,13 +5,25 @@
       "name": "Netflix",
       "category": "Streaming",
       "desc": "La plataforma de streaming más popular del mundo. Películas, series y documentales originales.",
-      "image": "",
+      "image": "/images/uploads/netflix-n-seeklogo.png",
       "inStock": true,
       "options": [
-        { "label": "1 Pantalla / 1 Mes", "price": 3500 },
-        { "label": "1 Pantalla / 3 Meses", "price": 9500 },
-        { "label": "2 Pantallas / 1 Mes", "price": 5500 },
-        { "label": "2 Pantallas / 3 Meses", "price": 14500 }
+        {
+          "label": "1 Pantalla / 1 Mes",
+          "price": 3500
+        },
+        {
+          "label": "1 Pantalla / 3 Meses",
+          "price": 9500
+        },
+        {
+          "label": "2 Pantallas / 1 Mes",
+          "price": 5500
+        },
+        {
+          "label": "2 Pantallas / 3 Meses",
+          "price": 14500
+        }
       ]
     },
     {
@@ -22,9 +34,18 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 2500 },
-        { "label": "3 Meses", "price": 6500 },
-        { "label": "6 Meses", "price": 11500 }
+        {
+          "label": "1 Mes",
+          "price": 2500
+        },
+        {
+          "label": "3 Meses",
+          "price": 6500
+        },
+        {
+          "label": "6 Meses",
+          "price": 11500
+        }
       ]
     },
     {
@@ -35,9 +56,18 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 2800 },
-        { "label": "3 Meses", "price": 7200 },
-        { "label": "6 Meses", "price": 13000 }
+        {
+          "label": "1 Mes",
+          "price": 2800
+        },
+        {
+          "label": "3 Meses",
+          "price": 7200
+        },
+        {
+          "label": "6 Meses",
+          "price": 13000
+        }
       ]
     },
     {
@@ -48,9 +78,18 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 2200 },
-        { "label": "3 Meses", "price": 5800 },
-        { "label": "6 Meses", "price": 10500 }
+        {
+          "label": "1 Mes",
+          "price": 2200
+        },
+        {
+          "label": "3 Meses",
+          "price": 5800
+        },
+        {
+          "label": "6 Meses",
+          "price": 10500
+        }
       ]
     },
     {
@@ -61,8 +100,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 1800 },
-        { "label": "3 Meses", "price": 4800 }
+        {
+          "label": "1 Mes",
+          "price": 1800
+        },
+        {
+          "label": "3 Meses",
+          "price": 4800
+        }
       ]
     },
     {
@@ -73,8 +118,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 2500 },
-        { "label": "3 Meses", "price": 6500 }
+        {
+          "label": "1 Mes",
+          "price": 2500
+        },
+        {
+          "label": "3 Meses",
+          "price": 6500
+        }
       ]
     },
     {
@@ -85,8 +136,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 2000 },
-        { "label": "3 Meses", "price": 5200 }
+        {
+          "label": "1 Mes",
+          "price": 2000
+        },
+        {
+          "label": "3 Meses",
+          "price": 5200
+        }
       ]
     },
     {
@@ -97,8 +154,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 1500 },
-        { "label": "3 Meses", "price": 4000 }
+        {
+          "label": "1 Mes",
+          "price": 1500
+        },
+        {
+          "label": "3 Meses",
+          "price": 4000
+        }
       ]
     },
     {
@@ -109,9 +172,18 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 1800 },
-        { "label": "3 Meses", "price": 4800 },
-        { "label": "6 Meses", "price": 8500 }
+        {
+          "label": "1 Mes",
+          "price": 1800
+        },
+        {
+          "label": "3 Meses",
+          "price": 4800
+        },
+        {
+          "label": "6 Meses",
+          "price": 8500
+        }
       ]
     },
     {
@@ -122,8 +194,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 2000 },
-        { "label": "3 Meses", "price": 5200 }
+        {
+          "label": "1 Mes",
+          "price": 2000
+        },
+        {
+          "label": "3 Meses",
+          "price": 5200
+        }
       ]
     },
     {
@@ -134,8 +212,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 1500 },
-        { "label": "3 Meses", "price": 4000 }
+        {
+          "label": "1 Mes",
+          "price": 1500
+        },
+        {
+          "label": "3 Meses",
+          "price": 4000
+        }
       ]
     },
     {
@@ -146,8 +230,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 2200 },
-        { "label": "3 Meses", "price": 5800 }
+        {
+          "label": "1 Mes",
+          "price": 2200
+        },
+        {
+          "label": "3 Meses",
+          "price": 5800
+        }
       ]
     },
     {
@@ -158,9 +248,18 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 2500 },
-        { "label": "3 Meses", "price": 6500 },
-        { "label": "1 Año", "price": 22000 }
+        {
+          "label": "1 Mes",
+          "price": 2500
+        },
+        {
+          "label": "3 Meses",
+          "price": 6500
+        },
+        {
+          "label": "1 Año",
+          "price": 22000
+        }
       ]
     },
     {
@@ -171,8 +270,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 15000 },
-        { "label": "3 Meses", "price": 42000 }
+        {
+          "label": "1 Mes",
+          "price": 15000
+        },
+        {
+          "label": "3 Meses",
+          "price": 42000
+        }
       ]
     },
     {
@@ -183,9 +288,18 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 2500 },
-        { "label": "3 Meses", "price": 6500 },
-        { "label": "1 Año", "price": 18000 }
+        {
+          "label": "1 Mes",
+          "price": 2500
+        },
+        {
+          "label": "3 Meses",
+          "price": 6500
+        },
+        {
+          "label": "1 Año",
+          "price": 18000
+        }
       ]
     },
     {
@@ -196,8 +310,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 4500 },
-        { "label": "3 Meses", "price": 12000 }
+        {
+          "label": "1 Mes",
+          "price": 4500
+        },
+        {
+          "label": "3 Meses",
+          "price": 12000
+        }
       ]
     },
     {
@@ -208,8 +328,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 4000 },
-        { "label": "3 Meses", "price": 10500 }
+        {
+          "label": "1 Mes",
+          "price": 4000
+        },
+        {
+          "label": "3 Meses",
+          "price": 10500
+        }
       ]
     },
     {
@@ -220,8 +346,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 8500 },
-        { "label": "3 Meses", "price": 22000 }
+        {
+          "label": "1 Mes",
+          "price": 8500
+        },
+        {
+          "label": "3 Meses",
+          "price": 22000
+        }
       ]
     },
     {
@@ -232,8 +364,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 3200 },
-        { "label": "3 Meses", "price": 8500 }
+        {
+          "label": "1 Mes",
+          "price": 3200
+        },
+        {
+          "label": "3 Meses",
+          "price": 8500
+        }
       ]
     },
     {
@@ -244,8 +382,14 @@
       "image": "",
       "inStock": true,
       "options": [
-        { "label": "1 Mes", "price": 12000 },
-        { "label": "3 Meses", "price": 32000 }
+        {
+          "label": "1 Mes",
+          "price": 12000
+        },
+        {
+          "label": "3 Meses",
+          "price": 32000
+        }
       ]
     }
   ]
